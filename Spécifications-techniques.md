@@ -23,3 +23,4 @@ Technologies frontend
 
 Autres:
 - Git
+- docker
