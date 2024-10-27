@@ -1,0 +1,2 @@
+- Utilisation de vercel pour déployer la partie frontend
+- utilisation d'un provider cloud pour déployer l'api 
