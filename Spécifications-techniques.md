@@ -27,4 +27,5 @@ Technologies frontend
 
 Autres:
 - Git
+- Conventional commit
 - docker
