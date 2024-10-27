@@ -29,4 +29,13 @@ ou le lancement de l'application
 Ensuite, nous souhaitons exposer une première api qui permet de lister l'ensemble des fruits. 
 Pour commencer, un fruit est décris par son identifiant, son nom.
 
-La première étape serait d'écrire un test d'intégration décrivant notre intention. Ici nous choisissons le suffixe IT pour indiquer qu'on écrit un test d'intégration
+La première étape serait d'écrire un test d'intégration décrivant notre intention. Ici nous choisissons le suffixe IT pour indiquer qu'on écrit un test d'intégration.
+
+![image](https://github.com/user-attachments/assets/fa6f8f0f-11e0-40c3-9ce3-bc0243e21b91)
+
+Ici on souhaite utiliser AssertJ comme librairie d'assertions à la place de celle fourni par défaut par Junit5. 
+Ajoutons cette dépendance dans le pom décrivant les dépendances de notre application.
+
+![image](https://github.com/user-attachments/assets/c1071616-3ffe-48a4-a1ce-bc8dc1f2c976)
+
+
