@@ -8,6 +8,8 @@ Technologies backend
 - Java
 - maven
 - Spring REST
+- AssertJ
+- Junit 5
 
 
 Technologies frontend
