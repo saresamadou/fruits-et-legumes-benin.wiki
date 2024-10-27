@@ -3,6 +3,8 @@
 
 Technologies backend
 - Spring boot
+- Spring boot devtools pour le hot reload
+- Spring Web
 - Java
 - maven
 - Spring REST
