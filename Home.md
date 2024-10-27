@@ -10,7 +10,8 @@ Ainsi pour un utilisateur
 - L'application fournira pour chaque fruits et légumes les valeurs nutritionnelles des fruits ou légumes.
 - L'application proposera pour chaque fruits des idées de déserts.
 - L'application proposera pour chaque légumes des idées de plats.
-- L'application proposera pour chaque fruit ou légume afficher, une estimation de prix pour donner à l'utilisateur une idée des prix. L'utilisateur pourra éventuellement choisir de convertir le prix en euros, en dollars ou en yen
+- L'application proposera pour chaque fruit ou légume afficher, une estimation de prix pour donner à l'utilisateur une idée des prix (montant + devise, par ex 300 FCFA)
+- L'utilisateur pourra éventuellement choisir de convertir le prix en euros, en dollars ou en yen
 - L'application proposera de l’internationalisation pour permettre aux utilisateurs anglais de bénéficier de l'application.
 
 Pour un administrateur
