@@ -1,4 +1,4 @@
-Le but de cette application est de présenter les fruits et légumes du bénin en fonction des saisons.
+Le but de cette application est de présenter le catalogue des fruits et légumes du bénin en fonction des saisons.
 
 Ainsi pour un utilisateur 
 
